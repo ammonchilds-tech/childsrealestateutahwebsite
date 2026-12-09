@@ -261,10 +261,18 @@ export const TESTIMONIALS = [
 /** Non-family reviews for the homepage, strongest first. */
 export const HOMEPAGE_TESTIMONIALS = TESTIMONIALS.filter((t) => !t.name.endsWith("Childs")).slice(0, 4);
 
-/** Google Business Profile ("Ammon Childs Real Estate"). */
-export const GOOGLE_REVIEWS_URL = "https://g.page/r/CWFRH-qjeYuXEBM";
-/** Opens the "write a review" box directly. */
-export const GOOGLE_WRITE_REVIEW_URL = "https://g.page/r/CWFRH-qjeYuXEBM/review";
+/**
+ * Google Business Profile: the "Childs Real Estate" office listing at
+ * 825 E 1180 S Ste 300, American Fork (Place ID ChIJLzotopyDTYcRvQiRWvZInRY).
+ * Do NOT link the duplicate "Ammon Childs Real Estate" profile; it has no
+ * reviews. Punch list Task 10, Dec 7 2026.
+ */
+/** Opens the office listing on Google Maps, where its reviews show. */
+export const GOOGLE_REVIEWS_URL =
+  "https://www.google.com/maps/search/?api=1&query=Childs%20Real%20Estate&query_place_id=ChIJLzotopyDTYcRvQiRWvZInRY";
+/** Opens the "write a review" box directly (exact URL supplied by Ammon). */
+export const GOOGLE_WRITE_REVIEW_URL =
+  "https://search.google.com/local/writereview?placeid=ChIJLzotopyDTYcRvQiRWvZInRY";
 
 export const PROPERTY_TYPES = [
   "Single Family",
