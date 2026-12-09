@@ -1,24 +1,15 @@
 import Link from "next/link";
-import Image from "next/image";
 import { Phone, ArrowRight } from "lucide-react";
 import { TEAM } from "@/lib/constants";
+import { TeamVideo } from "./TeamVideo";
 
 export function TeamPreview() {
   return (
     <section className="bg-ink text-white py-20 md:py-28">
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row gap-12 md:gap-16 md:items-center">
-        {/* Photo with gold name tag */}
-        <div className="relative md:w-[44%] shrink-0">
-          <Image
-            src="/images/team/ammon-tasha-standing.jpg"
-            alt="Ammon and Tasha Childs"
-            width={1201}
-            height={1800}
-            className="w-full h-[520px] md:h-[640px] object-cover object-[50%_15%]"
-          />
-          <div className="absolute left-0 bottom-0 bg-gold text-ink px-6 py-4 font-display text-2xl md:text-[28px] leading-tight">
-            Ammon &amp; Tasha Childs
-          </div>
+        {/* Team photo; plays the "Meet the team" video on click */}
+        <div className="md:w-[44%] shrink-0">
+          <TeamVideo />
         </div>
 
         {/* Copy */}
