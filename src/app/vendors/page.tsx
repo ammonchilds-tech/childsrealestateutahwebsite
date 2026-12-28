@@ -17,7 +17,16 @@ export const metadata: Metadata = {
   },
 };
 
-const categories = [
+type Vendor = {
+  business: string;
+  contact: string;
+  phone: string;
+  email: string;
+  services: string;
+  website?: string;
+};
+
+const categories: { name: string; vendors: Vendor[] }[] = [
   {
     name: "Cleaning Services",
     vendors: [
@@ -118,6 +127,12 @@ const categories = [
     ],
   },
   {
+    name: "Bookkeeping & Accounting",
+    vendors: [
+      { business: "Holly B Accounting", contact: "Holly", phone: "385.204.3749", email: "holly@hollybaccounting.com", website: "hollybaccounting.com", services: "Bookkeeping and Accounting for Small Businesses" },
+    ],
+  },
+  {
     name: "Tax Services",
     vendors: [
       { business: "Mansker Tax Service", contact: "", phone: "385.482.5470", email: "", services: "Tax Services / CPA" },
@@ -182,6 +197,16 @@ export default function VendorsPage() {
                     )}
                     {vendor.email && (
                       <p className="text-sm text-foreground">{vendor.email}</p>
+                    )}
+                    {vendor.website && (
+                      <a
+                        href={`https://${vendor.website}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block text-sm text-foreground underline underline-offset-2 hover:text-accent"
+                      >
+                        {vendor.website}
+                      </a>
                     )}
                   </div>
                 </div>

@@ -21,6 +21,15 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    slug: "utah-december-2026-market-update",
+    title: "Utah December 2026 Market Update: Homes Take Longer to Sell and Utah County Buyers Gain Room to Negotiate",
+    excerpt:
+      "Utah County closed 436 homes in December at an average of $700,872, about 96% of list price. Salt Lake County closed 615 at $631,677, about 98% of list. Days on market rose to 85 and 80. Here's what it means for sellers and buyers heading into 2027.",
+    date: "December 28, 2026",
+    readTime: "7 min read",
+    category: "Market Update",
+  },
+  {
     slug: "utah-november-2026-market-update",
     title: "Utah November 2026 Market Update: Utah County Sells Near Asking While Salt Lake Buyers Negotiate",
     excerpt:
