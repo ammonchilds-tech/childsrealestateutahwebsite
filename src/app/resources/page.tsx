@@ -98,7 +98,7 @@ const RESOURCES = [
   {
     title: "Utah Market Update",
     description:
-      "Monthly analysis of Utah County and Salt Lake Valley real estate trends, median prices, inventory levels, and what it means for buyers and sellers.",
+      "Monthly analysis of Utah County and Salt Lake Valley average prices, days on market, and number of sales, and what they mean for buyers and sellers.",
     icon: TrendingUp,
     category: "Market",
     readTime: "5 min read",
